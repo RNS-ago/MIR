@@ -11,4 +11,4 @@ if (-not (Test-Path $VENV_FOLDER)) {
     Write-Host "Requirements installed."
 }
 
-Start-Process -FilePath ".\.venv\Scripts\python.exe" -ArgumentList "src/src/recipeManager.py" -WindowStyle Hidden
+Start-Process -FilePath ".\.venv\Scripts\python.exe" -ArgumentList "src/recipeManager.py" -WindowStyle Hidden
